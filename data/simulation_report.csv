@@ -1,0 +1,8 @@
+metric,value
+total_drones,6.0
+eligible_drones,2.0
+total_incidents,4.0
+assigned_incidents,2.0
+unassigned_incidents,2.0
+assignment_rate,50.0
+average_eta,775.2

@@ -1,0 +1,5 @@
+incident_id,priority,drone_id,eta,status
+I4,5,D5,263.33,ASSIGNED
+I2,3,D1,1287.07,ASSIGNED
+I3,3,,,NO AVAILABLE DRONE
+I1,2,,,NO AVAILABLE DRONE
